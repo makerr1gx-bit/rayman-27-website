@@ -1,0 +1,62 @@
+#title {
+    color: rgb(38, 31, 19);
+    font-size: 36px;
+    text-align: center;
+    font-family: 'raid', sans-serif;
+}
+
+#section-title {
+    color: rgb(74, 63, 25);
+    font-size: 25px;
+    text-align: left;
+    font-family: 'google-bold', sans-serif;
+    margin-bottom: 5px;
+}
+
+#section-text {
+    color: rgb(44, 40, 34);
+    font-size: 16px;
+    text-align: left;
+    font-family: 'google', sans-serif;
+    margin-top: 0px;
+}
+
+#line {
+    border: 1px solid rgb(44, 40, 34);
+    margin: 20px 0;
+}
+
+#subtitle {
+    color: rgb(16, 58, 16);
+    font-size: 18px;
+    text-align: center;
+    font-family: 'raid', sans-serif;
+}
+
+#section-text-contct {
+    color: rgb(68, 53, 31);
+    font-size: 29px;
+    text-align: center;
+    font-family: 'google-bold', sans-serif;
+    margin-top: 0px;
+}
+
+body {
+    background-color: rgb(171, 152, 119);
+}
+
+@font-face {
+    font-family: 'raid';
+    src: url('font/raid.ttf') format('truetype');
+}
+
+@font-face {
+    font-family: 'google';
+    src: url('font/google/google.ttf') format('truetype');
+}
+
+@font-face {
+    font-family: 'google-bold';
+    src: url('font/google/google-bold.ttf') format('truetype');
+}
+
