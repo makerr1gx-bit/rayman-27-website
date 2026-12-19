@@ -1,4 +1,6 @@
 # rayman 27 website
+view it here: https://makerr1gx-bit.github.io/rayman-27-website/
+
 something i made just to show my stuff such as:
 1. my art
 2. deviantart
