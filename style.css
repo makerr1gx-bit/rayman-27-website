@@ -59,13 +59,3 @@ body {
     font-family: 'google-bold';
     src: url('font/google/google-bold.ttf') format('truetype');
 }
-
-.trailer {
-  display: block;
-  width: 100%;
-  max-width: 720px;
-  height: auto;
-  aspect-ratio: 16 / 9;
-  margin: 0 auto;
-  border: 0;
-}
